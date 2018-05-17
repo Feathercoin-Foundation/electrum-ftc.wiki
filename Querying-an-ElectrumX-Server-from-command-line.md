@@ -51,29 +51,29 @@
 
 ## The new 1.1 protocol methods (requires to send the clients protocol version upfront)
 
-**blockchain.scripthash.get_balance  https://github.com/kyuupichan/electrumx/blob/35dd1f61996b02a84691ea71ff50f0900df969bc/docs/PROTOCOL.rst#blockchainscripthashget_balance**
+**[blockchain.scripthash.get_balance](https://github.com/kyuupichan/electrumx/blob/35dd1f61996b02a84691ea71ff50f0900df969bc/docs/PROTOCOL.rst#blockchainscripthashget_balance)**
 
-`(echo '{ "id": 0, "method": "server.version", "params": [ "3.0.3", "1.1" ] }'; sleep 1; echo '{ "id": 1, "method":"blockchain.scripthash.get_balance", "params":["6v7hj9BySkqKYP1rKZDGcc6jdspYxTD4xs"] }'; sleep 1) | ncat electrumx-ch-1.feathercoin.ch 50001`
-
-
-**blockchain.scripthash.get_history  https://github.com/kyuupichan/electrumx/blob/35dd1f61996b02a84691ea71ff50f0900df969bc/docs/PROTOCOL.rst#blockchainscripthashget_history**
-
-`(echo '{ "id": 0, "method": "server.version", "params": [ "3.0.3", "1.1" ] }'; sleep 1; echo '{ "id": 1, "method":"blockchain.scripthash.get_history", "params":["6v7hj9BySkqKYP1rKZDGcc6jdspYxTD4xs"] }'; sleep 1) | ncat electrumx-ch-1.feathercoin.ch 50001`
+`(echo '{ "id": 0, "method": "server.version", "params": [ "3.0.3", "1.1" ] }'; sleep 1; echo '{ "id": 1, "method":"blockchain.scripthash.get_balance", "params":["8616b7e9459a3d76da1d8a8ac628db9b3cb2a784fba5f1115478010e8c5dd35b"] }'; sleep 1) | ncat electrumx-ch-1.feathercoin.ch 50001`
 
 
-**blockchain.scripthash.get_mempool  https://github.com/kyuupichan/electrumx/blob/35dd1f61996b02a84691ea71ff50f0900df969bc/docs/PROTOCOL.rst#blockchainscripthashget_mempool**
+**[blockchain.scripthash.get_history](https://github.com/kyuupichan/electrumx/blob/35dd1f61996b02a84691ea71ff50f0900df969bc/docs/PROTOCOL.rst#blockchainscripthashget_history)**
 
-`(echo '{ "id": 0, "method": "server.version", "params": [ "3.0.3", "1.1" ] }'; sleep 1; echo '{ "id": 1, "method":"blockchain.scripthash.get_mempool", "params":["6v7hj9BySkqKYP1rKZDGcc6jdspYxTD4xs"] }'; sleep 1) | ncat electrumx-ch-1.feathercoin.ch 50001`
-
-
-**blockchain.scripthash.listunspent  https://github.com/kyuupichan/electrumx/blob/35dd1f61996b02a84691ea71ff50f0900df969bc/docs/PROTOCOL.rst#blockchainscripthashlistunspent**
-
-`(echo '{ "id": 0, "method": "server.version", "params": [ "3.0.3", "1.1" ] }'; sleep 1; echo '{ "id": 1, "method":"blockchain.scripthash.listunspent", "params":["6v7hj9BySkqKYP1rKZDGcc6jdspYxTD4xs"] }'; sleep 1) | ncat electrumx-ch-1.feathercoin.ch 50001`
+`(echo '{ "id": 0, "method": "server.version", "params": [ "3.0.3", "1.1" ] }'; sleep 1; echo '{ "id": 1, "method":"blockchain.scripthash.get_history", "params":["8616b7e9459a3d76da1d8a8ac628db9b3cb2a784fba5f1115478010e8c5dd35b"] }'; sleep 1) | ncat electrumx-ch-1.feathercoin.ch 50001`
 
 
-**blockchain.scripthash.subscribe  https://github.com/kyuupichan/electrumx/blob/35dd1f61996b02a84691ea71ff50f0900df969bc/docs/PROTOCOL.rst#blockchainscripthashsubscribe**
+**[blockchain.scripthash.get_mempool](https://github.com/kyuupichan/electrumx/blob/35dd1f61996b02a84691ea71ff50f0900df969bc/docs/PROTOCOL.rst#blockchainscripthashget_mempool)**
 
-(echo '{ "id": 0, "method": "server.version", "params": [ "3.0.3", "1.1" ] }'; sleep 1; echo '{ "id": 1, "method":"blockchain.scripthash.subscribe", "params":["6v7hj9BySkqKYP1rKZDGcc6jdspYxTD4xs"] }'; sleep 1) | ncat electrumx-ch-1.feathercoin.ch 50001
+`(echo '{ "id": 0, "method": "server.version", "params": [ "3.0.3", "1.1" ] }'; sleep 1; echo '{ "id": 1, "method":"blockchain.scripthash.get_mempool", "params":["8616b7e9459a3d76da1d8a8ac628db9b3cb2a784fba5f1115478010e8c5dd35b"] }'; sleep 1) | ncat electrumx-ch-1.feathercoin.ch 50001`
+
+
+**[blockchain.scripthash.listunspent](https://github.com/kyuupichan/electrumx/blob/35dd1f61996b02a84691ea71ff50f0900df969bc/docs/PROTOCOL.rst#blockchainscripthashlistunspent)**
+
+`(echo '{ "id": 0, "method": "server.version", "params": [ "3.0.3", "1.1" ] }'; sleep 1; echo '{ "id": 1, "method":"blockchain.scripthash.listunspent", "params":["8616b7e9459a3d76da1d8a8ac628db9b3cb2a784fba5f1115478010e8c5dd35b"] }'; sleep 1) | ncat electrumx-ch-1.feathercoin.ch 50001`
+
+
+**[blockchain.scripthash.subscribe](https://github.com/kyuupichan/electrumx/blob/35dd1f61996b02a84691ea71ff50f0900df969bc/docs/PROTOCOL.rst#blockchainscripthashsubscribe)**
+
+(echo '{ "id": 0, "method": "server.version", "params": [ "3.0.3", "1.1" ] }'; sleep 1; echo '{ "id": 1, "method":"blockchain.scripthash.subscribe", "params":["8616b7e9459a3d76da1d8a8ac628db9b3cb2a784fba5f1115478010e8c5dd35b"] }'; sleep 1) | ncat electrumx-ch-1.feathercoin.ch 50001
 
 
 # Notes
