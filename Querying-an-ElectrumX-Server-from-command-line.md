@@ -1,3 +1,8 @@
+**Using Powershell**
+` Invoke-Command { echo '{ "id": 0, "method": "server.banner", "params": [] }'; Start-Sleep -
+s 1} | ncat electrumx-ch-1.feathercoin.ch 50001`
+
+
 **Using SSL:**
 
 `(echo '{ "id": 0, "method": "server.version", "params": [ "2.7.11", "1.0" ] }'; sleep 1) | ncat --ssl electrumx-ch-1.feathercoin.ch 50002`
