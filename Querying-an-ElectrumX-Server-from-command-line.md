@@ -1,4 +1,5 @@
 **Using Powershell**
+
 ` Invoke-Command { echo '{ "id": 0, "method": "server.banner", "params": [] }'; Start-Sleep -
 s 1} | ncat electrumx-ch-1.feathercoin.ch 50001`
 
